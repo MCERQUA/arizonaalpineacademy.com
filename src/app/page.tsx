@@ -13,6 +13,7 @@ import { SITE, CLUSTER_PAGES, FAQS, RESORTS } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Learn to Ski or Snowboard in Arizona",
+  alternates: { canonical: "/" },
   description:
     "Arizona Alpine Academy teaches Phoenix and Tucson beginners to ski and snowboard, then preps you for your first trip to Arizona Snowbowl, Sunrise Park Resort, or Mount Lemmon Ski Valley. Call 844-967-5247.",
 };
